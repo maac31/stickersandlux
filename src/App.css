@@ -1,0 +1,535 @@
+/* === ESTILO GENERAL === */
+body {
+  margin: 0;
+  font-family: "Poppins", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(180deg, #f9f9f9 0%, #ffffff 100%);
+  color: #333;
+  overflow-x: hidden;
+}
+
+/* === NAVBAR === */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  padding: 15px 60px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar img {
+  height: 55px;
+  transition: transform 0.2s ease;
+}
+
+.navbar img:hover {
+  transform: scale(1.05);
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+  transition: color 0.3s ease;
+  position: relative;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: -5px;
+  left: 0;
+  background: #ff4b2b;
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #ff4b2b;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+/* === SECCIONES GENERALES === */
+.content {
+  padding: 80px 8%;
+  min-height: 80vh;
+  text-align: center;
+}
+
+/* === HOME === */
+.home-page {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 60px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 80px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.home-text {
+  flex: 1;
+  text-align: left;
+}
+
+.home-title {
+  font-size: 3rem;
+  font-weight: 800;
+  color: #1a1a1a;
+  margin-bottom: 10px;
+}
+
+.home-title span {
+  color: #ff4b2b;
+}
+
+.home-subtitle {
+  color: #ff4b2b;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 25px;
+}
+
+.home-description {
+  font-size: 1.1rem;
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 35px;
+  max-width: 600px;
+}
+
+.home-stats {
+  display: flex;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+.home-stats h2 {
+  color: #ff4b2b;
+  font-size: 2rem;
+  margin-bottom: 5px;
+}
+
+.home-stats p {
+  font-weight: 500;
+  color: #333;
+}
+
+.home-image {
+  flex: 1;
+  text-align: center;
+}
+
+.home-image img {
+  width: 100%;
+  max-width: 420px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.home-image img:hover {
+  transform: scale(1.03);
+}
+
+/* === MISIÓN Y VISIÓN === */
+.mision-vision-page {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 80px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  color: #333;
+  text-align: center;
+}
+
+.intro-text {
+  color: #ff4b2b;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.title {
+  color: #1a1a1a;
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+.subtitle {
+  max-width: 800px;
+  margin: 0 auto 40px;
+  color: #555;
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.cards-container {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 35px 25px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+  flex: 1 1 300px;
+  max-width: 380px;
+  transition: all 0.3s ease;
+  text-align: center;
+  border-top: 4px solid #ff4b2b;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(255, 75, 43, 0.15);
+}
+
+.card-icon {
+  background-color: #ff4b2b;
+  color: white;
+  font-size: 2rem;
+  width: 70px;
+  height: 70px;
+  line-height: 70px;
+  border-radius: 50%;
+  margin: 0 auto 20px auto;
+}
+
+.card h2 {
+  color: #ff4b2b;
+  margin-bottom: 15px;
+  font-size: 1.3rem;
+}
+
+.card p {
+  color: #555;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* === CONTACTO === */
+.contact-page {
+  padding: 80px 8%;
+  text-align: center;
+}
+
+.contact-page h1 {
+  font-size: 2.5rem;
+  color: #ff4b2b;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.contact-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 50px;
+  flex-wrap: wrap;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.contact-info {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  flex: 1;
+  min-width: 320px;
+  text-align: left;
+  border-top: 4px solid #ff4b2b;
+}
+
+.contact-info h2 {
+  color: #ff4b2b;
+  font-size: 1.3rem;
+  margin-top: 20px;
+  border-bottom: 2px solid #ff4b2b;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.contact-info p {
+  margin: 10px 0;
+  color: #333;
+  line-height: 1.6;
+}
+
+.map-container {
+  flex: 1 1 500px;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+  background: #ffffff;
+}
+
+.map-container iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 350px;
+  border: 0;
+  border-radius: 16px;
+}
+
+/* === FOOTER === */
+.footer {
+  background: #1a1a1a;
+  color: #f0f0f0;
+  padding: 50px 8% 25px;
+  font-size: 0.95rem;
+  margin-top: 60px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.footer-section {
+  flex: 1 1 250px;
+}
+
+.footer-section h3 {
+  color: #ff4b2b;
+  margin-bottom: 15px;
+}
+
+.footer-section p,
+.footer-section ul li a {
+  color: #ccc;
+  transition: color 0.2s ease;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 10px;
+}
+
+.footer-section ul li a:hover {
+  color: #ffffff;
+}
+
+.footer-bottom {
+  border-top: 1px solid #333;
+  text-align: center;
+  margin-top: 30px;
+  padding-top: 15px;
+  font-size: 0.9rem;
+  color: #bbb;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 992px) {
+  .home-page {
+    flex-direction: column;
+    text-align: center;
+    padding: 60px 20px;
+  }
+
+  .home-text {
+    text-align: center;
+  }
+
+  .cards-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .contact-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .navbar {
+    padding: 15px 30px;
+  }
+}
+
+/* 🎯 CONTENEDOR GENERAL */
+.catalogo-container {
+  padding: 60px 8%;
+  background: linear-gradient(180deg, #f9f9f9 0%, #ffffff 100%);
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+}
+
+/* 🏷️ TÍTULO PRINCIPAL */
+.catalogo-title {
+  font-size: 2.5rem;
+  color: #1a1a1a;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin-bottom: 50px;
+  text-transform: uppercase;
+  position: relative;
+}
+
+.catalogo-title::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  background-color: #ff4b2b;
+  margin: 12px auto 0;
+  border-radius: 2px;
+}
+
+/* 🧩 SECCIONES */
+.catalogo-section {
+  margin-bottom: 80px;
+}
+
+.section-title {
+  font-size: 1.8rem;
+  color: #333;
+  text-transform: uppercase;
+  font-weight: 600;
+  margin-bottom: 10px;
+  letter-spacing: 0.5px;
+}
+
+.section-subtitle {
+  color: #666;
+  font-size: 1rem;
+  margin-bottom: 40px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
+}
+
+/* 🪟 GRID DE PRODUCTOS */
+.catalogo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 35px;
+  justify-items: center;
+}
+
+/* 💳 TARJETAS DE PRODUCTO */
+.catalogo-item {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px 15px;
+  width: 100%;
+  max-width: 270px;
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+.catalogo-item:hover {
+  transform: translateY(-8px);
+  box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* ✨ EFECTO DE BRILLO */
+.catalogo-item::before {
+  content: "";
+  position: absolute;
+  top: -60px;
+  left: -60px;
+  width: 120px;
+  height: 120px;
+  background: rgba(255, 75, 43, 0.1);
+  transform: rotate(45deg);
+  transition: all 0.4s ease;
+}
+.catalogo-item:hover::before {
+  top: -20px;
+  left: -20px;
+  background: rgba(255, 75, 43, 0.15);
+}
+
+/* 🖼️ IMÁGENES */
+.catalogo-item img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  transition: transform 0.3s ease;
+}
+
+.catalogo-item:hover img {
+  transform: scale(1.05);
+}
+
+/* 📋 TEXTOS DE PRODUCTO */
+.catalogo-item h3 {
+  font-size: 1.15rem;
+  color: #222;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.tipo {
+  color: #777;
+  font-size: 0.9rem;
+  font-style: italic;
+  margin-bottom: 6px;
+}
+
+.descripcion {
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 12px;
+  line-height: 1.5;
+  height: 50px;
+}
+
+/* 💲 PRECIO */
+.precio {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #ff4b2b;
+}
+
+/* 🔘 BOTÓN (opcional para ampliar catálogo) */
+.btn-vermas {
+  margin-top: 15px;
+  padding: 8px 18px;
+  border: none;
+  border-radius: 25px;
+  background-color: #ff4b2b;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.btn-vermas:hover {
+  background-color: #e63a1a;
+}
